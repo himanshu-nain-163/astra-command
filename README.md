@@ -78,7 +78,7 @@ cd astra-command
 ## 📸 Screenshots
 
 ![Hero](./screenshots/hero.png)
-![Planets](./screenshots/planets.png)
+![Missions](./screenshots/missions.png)
 ![Orrery](./screenshots/orrery.png)
 ![ISS Tracker](./screenshots/iss.png)
 
